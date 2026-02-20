@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacman Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>PACMAN</h1>
+            <div class="game-info">
+                <div class="score-display">
+                    <span>Score: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="lives-display">
+                    <span>Lives: </span>
+                    <span id="lives">3</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" tabindex="0"></canvas>
+            <div id="startScreen" class="screen-overlay">
+                <div class="screen-content">
+                    <h2>PACMAN</h2>
+                    <p>Use arrow keys to move</p>
+                    <p>Collect all dots to win!</p>
+                    <button id="startButton" class="game-button">Start Game</button>
+                </div>
+            </div>
+            <div id="gameOverScreen" class="screen-overlay hidden">
+                <div class="screen-content">
+                    <h2 id="gameOverTitle">Game Over</h2>
+                    <p>Final Score: <span id="finalScore">0</span></p>
+                    <button id="restartButton" class="game-button">Play Again</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-controls">
+            <p>Use <strong>Arrow Keys</strong> to move Pacman</p>
+        </div>
+    </div>
+    
+    <script src="pacman.js"></script>
+    <script src="ghost.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
